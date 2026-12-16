@@ -148,6 +148,24 @@
 <p>An automated production line concept designed to assemble a standard pen across four core stages: (1) Tip (Nib) installation &amp; check, (2) Ink reservoir insertion &amp; leak check, (3) Barrel assembly, and (4) Cap &amp; final inspection.</p>
 </div>
 </section>
+<section id="production-line-details" class="wrapper style2 spotlights">
+<div class="inner">
+<h2>How My Automated Pen Production Line Works</h2>
+<p>A Python-based simulation modeling an automated production and packaging line for ballpoint pens across sequential stations, quality checks, control interfaces, and real-time monitoring.</p>
+<h3>1. Component Manufacturing</h3>
+<p>Four core pen components are modeled across dedicated stations: the barrel, tip, ink cartridge, and cap.</p>
+<h3>2. Quality Control</h3>
+<p>Parts are inspected prior to assembly so defective units are rejected and accepted components move forward to staging bins.</p>
+<h3>3. Assembly &amp; Packaging</h3>
+<p>Accepted components are assembled into complete pens, verified in a final quality check, and packaged for dispatch with shipped counts tracked.</p>
+<h3>4. HMI Control System</h3>
+<p>A graphical Human-Machine Interface built with Python and Tkinter provides start/stop controls, station status views, production counters, and rejection tracking.</p>
+<h3>5. Temperature Monitoring</h3>
+<p>Ink heating is regulated using a PID control loop around a 65 °C setpoint, logging telemetry to InfluxDB for Grafana visualization and fault handling when temperature drops low.</p>
+<h3>6. Technologies Used</h3>
+<p>Python for line simulation, Tkinter for the HMI panel, InfluxDB for time-series data storage, Grafana for monitoring dashboards, and Git/GitHub for version control.</p>
+</div>
+</section>
 <!-- Footer -->
 <section id="footer">
 <div class="inner">
